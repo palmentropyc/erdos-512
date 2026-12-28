@@ -1,0 +1,12 @@
+ok    golden  (norm-main)/log R from 0.085 to 0.247, last 0.085;  norm 10.808, (4/pi^3)L 10.971, without the earlier gaps 11.387
+ok    sqrt2   (norm-main)/log R from 0.110 to 0.259, last 0.110;  norm 10.779, (4/pi^3)L 10.625, without the earlier gaps 11.351
+ok    e-like  (norm-main)/log R from 0.139 to 0.247, last 0.139;  norm 10.698, (4/pi^3)L 10.138, without the earlier gaps 11.379
+ok    gap3    (norm-main)/log R from 0.207 to 0.333, last 0.234;  norm 8.293, (4/pi^3)L 6.427, without the earlier gaps 11.388
+ok    gap4    (norm-main)/log R from 0.157 to 0.248, last 0.248;  norm 7.106, (4/pi^3)L 4.894, without the earlier gaps 11.386
+ok    gap5    (norm-main)/log R from 0.216 to 0.374, last 0.217;  norm 7.468, (4/pi^3)L 6.006, without the earlier gaps 7.168
+ok    small   (norm-main)/log R from 0.124 to 0.279, last 0.126;  norm 10.799, (4/pi^3)L 10.167, without the earlier gaps 11.374
+ok    large   (norm-main)/log R from 0.133 to 0.299, last 0.133;  norm 10.826, (4/pi^3)L 10.085, without the earlier gaps 11.383
+ok    wide1   (norm-main)/log R from 0.089 to 0.333, last 0.265;  norm 8.639, (4/pi^3)L 5.778, without the earlier gaps 11.388
+      control, earlier gaps left out: -0.207  noticed
+ok    wide2   (norm-main)/log R from 0.087 to 0.333, last 0.277;  norm 8.747, (4/pi^3)L 5.655, without the earlier gaps 11.388
+      control, earlier gaps left out: -0.199  noticed

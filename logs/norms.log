@@ -1,0 +1,10 @@
+ok    golden  (norm-main)/log R from 0.101 to 0.351, at 2^20 0.101;  norm 19.307, main 17.908, (16/pi^4)L 15.230, norm/log^2 R 0.1005
+      control, constant doubled: down to -1.191  noticed
+ok    sqrt2   (norm-main)/log R from 0.139 to 0.429, at 2^20 0.139;  norm 19.662, main 17.739, (16/pi^4)L 14.778, norm/log^2 R 0.1023
+ok    e-like  (norm-main)/log R from 0.175 to 0.393, at 2^20 0.175;  norm 19.604, main 17.182, (16/pi^4)L 14.126, norm/log^2 R 0.1020
+ok    gap3    (norm-main)/log R from 0.275 to 0.487, at 2^20 0.286;  norm 14.693, main 10.726, (16/pi^4)L 9.444, norm/log^2 R 0.0765
+ok    gap4    (norm-main)/log R from 0.215 to 0.347, at 2^20 0.292;  norm 13.339, main 9.290, (16/pi^4)L 7.492, norm/log^2 R 0.0694
+ok    gap5    (norm-main)/log R from 0.293 to 0.519, at 2^20 0.293;  norm 14.357, main 10.295, (16/pi^4)L 8.138, norm/log^2 R 0.0747
+ok    small   (norm-main)/log R from 0.131 to 0.275, at 2^20 0.131;  norm 13.060, main 11.244, (16/pi^4)L 14.207, norm/log^2 R 0.0680
+ok    large   (norm-main)/log R from 0.145 to 0.350, at 2^20 0.145;  norm 17.990, main 15.985, (16/pi^4)L 14.068, norm/log^2 R 0.0936
+16/pi^4 = 0.1643, 8/pi^4 = 0.0821, 4/pi^4 = 0.0411

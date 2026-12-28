@@ -1,0 +1,4 @@
+ok    5000 Beatty   R = 50003 to 1700312: main term grows by 7.871, norm by 7.921, ratio 1.0064; norm - main from 2.616 to 2.666; control, constant times 1.3: ratio 0.7742 refused
+ok    5000 sawtooth R = 50003 to 1700312: main term grows by 5.239, norm by 5.254, ratio 1.0028; norm - main from 2.982 to 2.997; control, constant times 1.3: ratio 0.7714 refused
+ok    3000 Beatty   R = 33002 to 957190: main term grows by 6.839, norm by 6.807, ratio 0.9952; norm - main from 4.045 to 4.013; control, constant times 1.3: ratio 0.7656 refused
+ok    3000 sawtooth R = 33002 to 957190: main term grows by 4.715, norm by 5.042, ratio 1.0694; norm - main from 2.027 to 2.354; control, constant times 1.3: ratio 0.8226 refused

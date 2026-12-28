@@ -1,0 +1,12 @@
+ok    membership golden beta=0 
+ok    membership golden beta=3/7 
+ok    membership golden beta=-19/7 
+ok    membership golden beta=1/3 
+ok    membership sqrt2 beta=0 
+ok    membership sqrt2 beta=3/7 
+ok    membership sqrt2 beta=-19/7 
+ok    membership sqrt2 beta=1/3 
+ok    (2.2): q*|F^(m)-c_m e(m x0)| <= 10 largest 1.185
+ok    separation (3.1) 
+ok    multiples of q 
+ok    other m 
